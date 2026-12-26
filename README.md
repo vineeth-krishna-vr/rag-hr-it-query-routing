@@ -32,15 +32,20 @@ groundedness, hallucination risk).
 - **Vector store:** ChromaDB (persistent, cosine similarity)
 - **LLM:** Groq Llama-3.3-70b, with Google Gemini as an alternative engine
 - **Ingestion:** PDF (via pypdf) and CSV (via pandas) chunking into ChromaDB
+- **UI:** Streamlit, with an animated RAG flow visualizer, live KPI panel,
+  reasoning trace sidebar and PDF/CSV ingestion with progress
 - **Language:** Python
 
 ## Getting started
 
 ```bash
 pip install -r requirements.txt
+cp .env.example .env   # then add your GROQ_API_KEY (or GEMINI_API_KEY)
+streamlit run app.py
 ```
 
-You will need an API key for Groq (or Google Gemini). Pass it to the
+You will need an API key for Groq (or Google Gemini). The Streamlit app reads
+it from your `.env` file. To use the core directly, pass it to the
 orchestrator — never hard-code it:
 
 ```python
@@ -69,6 +74,8 @@ The local ChromaDB database is created in a `chroma_db/` folder next to
 ## Project structure
 
 ```text
+app.py             # Streamlit UI: chat, flow visualizer, KPIs, ingestion
 agent_core.py      # Router, planner, tools, memory, synthesizer, ingestion
 requirements.txt   # Python dependencies
+.env.example       # Template for your API key (copy to .env)
 ```

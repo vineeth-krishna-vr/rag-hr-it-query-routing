@@ -3,3 +3,5 @@ sentence-transformers
 pandas
 pypdf
 requests
+streamlit
+python-dotenv
