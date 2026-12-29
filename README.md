@@ -41,6 +41,7 @@ groundedness, hallucination risk).
 ```bash
 pip install -r requirements.txt
 cp .env.example .env   # then add your GROQ_API_KEY (or GEMINI_API_KEY)
+python data_setup.py   # one-time: seed ChromaDB with sample HR/IT policies
 streamlit run app.py
 ```
 
@@ -76,6 +77,7 @@ The local ChromaDB database is created in a `chroma_db/` folder next to
 ```text
 app.py             # Streamlit UI: chat, flow visualizer, KPIs, ingestion
 agent_core.py      # Router, planner, tools, memory, synthesizer, ingestion
+data_setup.py      # One-time ChromaDB seed: sample policies + episodic memory
 requirements.txt   # Python dependencies
 .env.example       # Template for your API key (copy to .env)
 ```
