@@ -1,7 +1,25 @@
-chromadb
-sentence-transformers
-pandas
-pypdf
-requests
-streamlit
-python-dotenv
+# ============================================================
+# Orchestrated Agent Workflow — Dependencies
+# ============================================================
+# Install with:  pip install -r requirements.txt
+# ============================================================
+
+# --- LLM Provider ---
+google-generativeai>=0.8.0  # Gemini 2.0 Flash reasoning / planning layer
+
+# --- Local Embeddings (cost-free after download) ---
+sentence-transformers>=2.7.0   # all-MiniLM-L6-v2 for semantic search
+
+# --- Vector Database ---
+chromadb>=0.5.0           # Persistent local vector store for Declarative + Episodic memory
+
+# --- UI Framework ---
+streamlit>=1.36.0         # Premium chat interface & live architecture viz
+
+# --- Utilities ---
+python-dotenv>=1.0.0      # .env file support for GROQ_API_KEY / GEMINI_API_KEY
+requests>=2.31.0          # HTTP client for the Groq / Gemini LLM APIs
+uuid6>=2024.1.12          # Deterministic UUIDs for ticket generation
+pypdf>=4.0.0              # Local PDF parsing
+pandas>=2.0.0             # CSV parsing and tabular data ingestion
+
