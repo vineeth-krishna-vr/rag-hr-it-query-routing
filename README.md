@@ -80,4 +80,5 @@ agent_core.py      # Router, planner, tools, memory, synthesizer, ingestion
 data_setup.py      # One-time ChromaDB seed: sample policies + episodic memory
 requirements.txt   # Python dependencies
 .env.example       # Template for your API key (copy to .env)
+docs/example-queries.md  # Sample HR/IT queries to try, and what to check
 ```
