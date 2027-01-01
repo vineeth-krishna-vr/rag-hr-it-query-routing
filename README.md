@@ -82,4 +82,5 @@ requirements.txt   # Python dependencies
 .env.example       # Template for your API key (copy to .env)
 docs/example-queries.md  # Sample HR/IT queries to try, and what to check
 docs/troubleshooting.md  # Common setup issues and fixes
+docs/architecture.md     # Request flow, components and data flow
 ```
